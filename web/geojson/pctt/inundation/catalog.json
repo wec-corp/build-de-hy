@@ -1,0 +1,513 @@
+{
+  "defaultId": "2024",
+  "areaBasis": "Diện tích pixel có ngập tại độ phân giải gốc; lớp độ sâu chỉ tính pixel > 0 m. Không nội suy diễn biến thời gian.",
+  "items": [
+    {
+      "id": "2017",
+      "label": "10/10/2017 · Sentinel-1",
+      "kind": "extent",
+      "source": "2017/HYE_NGAP_LUT_2017X10.tif",
+      "url": "/geojson/pctt/inundation/2017.png",
+      "coordinates": [
+        [
+          105.89157031677615,
+          21.008040755171898
+        ],
+        [
+          106.6576680176097,
+          21.008040755171898
+        ],
+        [
+          106.6576680176097,
+          20.249994621147497
+        ],
+        [
+          105.89157031677615,
+          20.249994621147497
+        ]
+      ],
+      "areaHa": 2254.533,
+      "classAreasHa": null,
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "4326",
+      "nativeSize": [
+        8528,
+        8439
+      ]
+    },
+    {
+      "id": "2021",
+      "label": "28/07/2021 · Sentinel-1",
+      "kind": "extent",
+      "source": "2021/HYE_NGAP_LUT_2021VII28.tif",
+      "url": "/geojson/pctt/inundation/2021.png",
+      "coordinates": [
+        [
+          105.89157031677615,
+          21.008040755171898
+        ],
+        [
+          106.6576680176097,
+          21.008040755171898
+        ],
+        [
+          106.6576680176097,
+          20.249994621147497
+        ],
+        [
+          105.89157031677615,
+          20.249994621147497
+        ]
+      ],
+      "areaHa": 5669.635,
+      "classAreasHa": null,
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "4326",
+      "nativeSize": [
+        8528,
+        8439
+      ]
+    },
+    {
+      "id": "2022",
+      "label": "17/04/2022 · Sentinel-1",
+      "kind": "extent",
+      "source": "2022/HYE_NGAP_LUT_2022IV17.tif",
+      "url": "/geojson/pctt/inundation/2022.png",
+      "coordinates": [
+        [
+          105.89157031677615,
+          21.008040755171898
+        ],
+        [
+          106.6576680176097,
+          21.008040755171898
+        ],
+        [
+          106.6576680176097,
+          20.249994621147497
+        ],
+        [
+          105.89157031677615,
+          20.249994621147497
+        ]
+      ],
+      "areaHa": 6394.43,
+      "classAreasHa": null,
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "4326",
+      "nativeSize": [
+        8528,
+        8439
+      ]
+    },
+    {
+      "id": "2024",
+      "label": "12/09/2024 · Sentinel-1",
+      "kind": "extent",
+      "source": "2024/HYE_NGAP_LUT_2024IX12.tif",
+      "url": "/geojson/pctt/inundation/2024.png",
+      "coordinates": [
+        [
+          105.8934567788728,
+          21.007052608359377
+        ],
+        [
+          106.65955185417957,
+          21.007052608359377
+        ],
+        [
+          106.65955185417957,
+          20.24900414488301
+        ],
+        [
+          105.8934567788728,
+          20.24900414488301
+        ]
+      ],
+      "areaHa": 5857.876,
+      "classAreasHa": null,
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "4326",
+      "nativeSize": [
+        8528,
+        8439
+      ]
+    },
+    {
+      "id": "2025",
+      "label": "02/10/2025 · Sentinel-1",
+      "kind": "vector",
+      "source": "2025/VECTOR/HYE_NGAP_LUT_2025X2.geojson",
+      "url": "/geojson/pctt/inundation/2025.geojson",
+      "areaHa": 541.302,
+      "classAreasHa": null,
+      "meanDepth": null,
+      "maxDepth": null
+    },
+    {
+      "id": "kich_ban-song_hong-bd1",
+      "label": "Kịch bản Sông Hồng · BD1",
+      "kind": "classes",
+      "source": "KICH_BAN/SONG_HONG/BD1/HYE_SONGHONG200_BOI5_BD1_H750_H180_DETAALL_DEHUU_LONGBUF2P5_ZNEG_FLOODCLASS5_5M_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-song_hong-bd1.png",
+      "coordinates": [
+        [
+          105.87969939393217,
+          20.96991542739659
+        ],
+        [
+          106.43218196324412,
+          20.96991542739659
+        ],
+        [
+          106.43218196324412,
+          20.31355352840444
+        ],
+        [
+          105.87969939393217,
+          20.31355352840444
+        ]
+      ],
+      "areaHa": 7743.445,
+      "classAreasHa": [
+        618.888,
+        436.122,
+        1124.782,
+        2192.11,
+        3371.542
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        11456,
+        14489
+      ]
+    },
+    {
+      "id": "kich_ban-song_hong-bd2",
+      "label": "Kịch bản Sông Hồng · BD2",
+      "kind": "classes",
+      "source": "KICH_BAN/SONG_HONG/BD2/HYE_SONGHONG200_BOI5_BD2_H830_H210_DETAALL_DEHUU_LONGBUF2P5_ZNEG_FLOODCLASS5_5M_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-song_hong-bd2.png",
+      "coordinates": [
+        [
+          105.87969939393217,
+          20.96991542739659
+        ],
+        [
+          106.43218196324412,
+          20.96991542739659
+        ],
+        [
+          106.43218196324412,
+          20.31355352840444
+        ],
+        [
+          105.87969939393217,
+          20.31355352840444
+        ]
+      ],
+      "areaHa": 8865.435,
+      "classAreasHa": [
+        502.782,
+        373.528,
+        1061.482,
+        2316.34,
+        4611.302
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        11456,
+        14489
+      ]
+    },
+    {
+      "id": "kich_ban-song_hong-bd3",
+      "label": "Kịch bản Sông Hồng · BD3",
+      "kind": "classes",
+      "source": "KICH_BAN/SONG_HONG/BD3/HYE_SONGHONG200_BOI5_BD3_H903_H240_DETAALL_DEHUU_LONGBUF2P5_ZNEG_FLOODCLASS5_5M_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-song_hong-bd3.png",
+      "coordinates": [
+        [
+          105.87969939393217,
+          20.96991542739659
+        ],
+        [
+          106.43218196324412,
+          20.96991542739659
+        ],
+        [
+          106.43218196324412,
+          20.31355352840444
+        ],
+        [
+          105.87969939393217,
+          20.31355352840444
+        ]
+      ],
+      "areaHa": 10321.615,
+      "classAreasHa": [
+        374.85,
+        288.258,
+        885.76,
+        2313.188,
+        6459.56
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        11456,
+        14489
+      ]
+    },
+    {
+      "id": "kich_ban-song_luoc-bd1",
+      "label": "Kịch bản Sông Luộc · BD1",
+      "kind": "classes",
+      "source": "KICH_BAN/SONG_LUOC/BD1/HYE_SONGLUOC100_BD1_H503_H250_DETA_DEHUU_LONGBUF2P5_ZNEG_FLOODCLASS5_5M_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-song_luoc-bd1.png",
+      "coordinates": [
+        [
+          106.1011422455326,
+          20.738538515312303
+        ],
+        [
+          106.44340479179733,
+          20.738538515312303
+        ],
+        [
+          106.44340479179733,
+          20.621899836851867
+        ],
+        [
+          106.1011422455326,
+          20.621899836851867
+        ]
+      ],
+      "areaHa": 1129.013,
+      "classAreasHa": [
+        70.398,
+        51.108,
+        158.302,
+        393.5,
+        455.705
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        7120,
+        2549
+      ]
+    },
+    {
+      "id": "kich_ban-song_luoc-bd2",
+      "label": "Kịch bản Sông Luộc · BD2",
+      "kind": "classes",
+      "source": "KICH_BAN/SONG_LUOC/BD2/HYE_SONGLUOC100_BD2_H554_H300_DETA_DEHUU_LONGBUF2P5_ZNEG_FLOODCLASS5_5M_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-song_luoc-bd2.png",
+      "coordinates": [
+        [
+          106.1011422455326,
+          20.738538515312303
+        ],
+        [
+          106.44340479179733,
+          20.738538515312303
+        ],
+        [
+          106.44340479179733,
+          20.621899836851867
+        ],
+        [
+          106.1011422455326,
+          20.621899836851867
+        ]
+      ],
+      "areaHa": 1321.185,
+      "classAreasHa": [
+        56.648,
+        49.82,
+        136.0,
+        369.685,
+        709.032
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        7120,
+        2549
+      ]
+    },
+    {
+      "id": "kich_ban-song_luoc-bd3",
+      "label": "Kịch bản Sông Luộc · BD3",
+      "kind": "classes",
+      "source": "KICH_BAN/SONG_LUOC/BD3/HYE_SONGLUOC100_BD3_H625_H350_DETA_DEHUU_LONGBUF2P5_ZNEG_FLOODCLASS5_5M_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-song_luoc-bd3.png",
+      "coordinates": [
+        [
+          106.1011422455326,
+          20.738538515312303
+        ],
+        [
+          106.44340479179733,
+          20.738538515312303
+        ],
+        [
+          106.44340479179733,
+          20.621899836851867
+        ],
+        [
+          106.1011422455326,
+          20.621899836851867
+        ]
+      ],
+      "areaHa": 1726.25,
+      "classAreasHa": [
+        52.732,
+        39.578,
+        126.138,
+        362.02,
+        1145.782
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        7120,
+        2549
+      ]
+    },
+    {
+      "id": "kich_ban-tra_ly-bd1",
+      "label": "Kịch bản Trà Lý · BD1",
+      "kind": "classes",
+      "source": "KICH_BAN/TRA_LY/BD1/HYE_TRALY_FLOODCLASS5_H275_H137_5M_GIUA_DETA_DEHUU_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-tra_ly-bd1.png",
+      "coordinates": [
+        [
+          106.68203383096044,
+          20.519616487904038
+        ],
+        [
+          107.11805217255296,
+          20.519616487904038
+        ],
+        [
+          107.11805217255296,
+          20.43292311005799
+        ],
+        [
+          106.68203383096044,
+          20.43292311005799
+        ]
+      ],
+      "areaHa": 204.678,
+      "classAreasHa": [
+        38.632,
+        25.16,
+        61.542,
+        71.555,
+        7.788
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        9084,
+        1843
+      ]
+    },
+    {
+      "id": "kich_ban-tra_ly-bd2",
+      "label": "Kịch bản Trà Lý · BD2",
+      "kind": "classes",
+      "source": "KICH_BAN/TRA_LY/BD2/HYE_TRALY_BD2_H336_H198_FLOODCLASS5_5M_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-tra_ly-bd2.png",
+      "coordinates": [
+        [
+          106.68203383096044,
+          20.519616487904038
+        ],
+        [
+          107.11805217255296,
+          20.519616487904038
+        ],
+        [
+          107.11805217255296,
+          20.43292311005799
+        ],
+        [
+          106.68203383096044,
+          20.43292311005799
+        ]
+      ],
+      "areaHa": 269.885,
+      "classAreasHa": [
+        29.865,
+        23.562,
+        62.572,
+        111.248,
+        42.638
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        9084,
+        1843
+      ]
+    },
+    {
+      "id": "kich_ban-tra_ly-bd3",
+      "label": "Kịch bản Trà Lý · BD3",
+      "kind": "classes",
+      "source": "KICH_BAN/TRA_LY/BD3/HYE_TRALY_BD3_H395_H285_FLOODCLASS5_5M_EPSG9209.tif",
+      "url": "/geojson/pctt/inundation/kich_ban-tra_ly-bd3.png",
+      "coordinates": [
+        [
+          106.68203383096044,
+          20.519616487904038
+        ],
+        [
+          107.11805217255296,
+          20.519616487904038
+        ],
+        [
+          107.11805217255296,
+          20.43292311005799
+        ],
+        [
+          106.68203383096044,
+          20.43292311005799
+        ]
+      ],
+      "areaHa": 326.137,
+      "classAreasHa": [
+        21.77,
+        16.552,
+        43.985,
+        123.84,
+        119.99
+      ],
+      "meanDepth": null,
+      "maxDepth": null,
+      "sourceCrs": "9209",
+      "nativeSize": [
+        9084,
+        1843
+      ]
+    }
+  ]
+}
